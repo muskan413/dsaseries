@@ -1,6 +1,7 @@
 public class looppractice {
     static void main() {
-        System.out.println("hi");
-        System.out.println("hi");
+      for ( int attempt=1 ; attempt <= 5; attempt++){
+        System.out.println("keep coding");
+      }
     }
 }
